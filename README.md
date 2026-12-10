@@ -1,2 +1,3 @@
 # grid-frequency-tools
-Estimate grid frequency response from PMU measurements.
+
+Estimate grid frequency response.
